@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Panel de turismo hotelero municipal · Municipal hotel tourism dashboard</title>
+<meta name="description" content="Proyecto demo de Ayokunle Ademola-John – no es un contrato con un cliente. Demo project by Ayokunle Ademola-John – not a client contract.">
+<link rel="stylesheet" href="style.css">
+<script src="vendor/chart.umd.min.js"></script>
+</head>
+<body>
+<div class="demo-banner" id="demoBanner">Proyecto demo de Ayokunle Ademola-John – no es un contrato con un cliente</div>
+<header>
+  <div class="wrap head">
+    <div>
+      <h1 id="t-title">Turismo hotelero en municipios turísticos de España</h1>
+      <p class="sub" id="t-sub">Viajeros, pernoctaciones, ocupación hotelera y población · datos abiertos del INE</p>
+    </div>
+    <div class="lang" role="group" aria-label="Idioma / Language">
+      <button id="btn-es" class="active" type="button">ES</button>
+      <button id="btn-en" type="button">EN</button>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="controls" aria-label="Filtros / Filters">
+    <label><span id="t-point">Municipio o punto turístico</span>
+      <select id="point"></select>
+    </label>
+    <label><span id="t-compare">Comparar con</span>
+      <select id="compare"></select>
+    </label>
+    <label><span id="t-year">Año</span>
+      <select id="year"></select>
+    </label>
+    <p class="note" id="periodNote"></p>
+  </section>
+
+  <section class="kpis" id="kpis" aria-live="polite"></section>
+
+  <section class="grid">
+    <div class="card wide">
+      <h2 id="t-monthly">Pernoctaciones hoteleras por mes</h2>
+      <canvas id="chartMonthly" height="110"></canvas>
+    </div>
+    <div class="card">
+      <h2 id="t-origin">Pernoctaciones por procedencia</h2>
+      <canvas id="chartOrigin" height="200"></canvas>
+    </div>
+    <div class="card">
+      <h2 id="t-occ">Grado de ocupación por plazas (%)</h2>
+      <canvas id="chartOcc" height="200"></canvas>
+    </div>
+    <div class="card wide">
+      <h2 id="t-annual">Pernoctaciones anuales (años completos)</h2>
+      <canvas id="chartAnnual" height="110"></canvas>
+    </div>
+    <div class="card wide">
+      <h2 id="t-rank">Municipios ordenados por pernoctaciones en el periodo</h2>
+      <p class="note" id="t-ranknote">Pulsa una barra para abrir ese municipio.</p>
+      <canvas id="chartRank" height="260"></canvas>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2 id="t-table">Tabla de datos del periodo seleccionado</h2>
+    <div class="tablewrap"><table id="table"></table></div>
+    <p><a id="download" href="#" download="datos_periodo.csv"><span id="t-download">Descargar la tabla en CSV</span></a></p>
+  </section>
+
+  <section class="card findings">
+    <h2 id="t-findings">Nota de resultados</h2>
+    <p><span id="t-findings-text">Resumen de dos páginas con los principales resultados:</span>
+      <a href="nota-resultados.pdf" id="t-findings-link">nota-resultados.pdf (español e inglés)</a></p>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p id="t-sources"></p>
+    <p id="t-notes"></p>
+    <p class="demo-foot" id="demoFoot">Proyecto demo de Ayokunle Ademola-John – no es un contrato con un cliente · Demo project by Ayokunle Ademola-John – not a client contract</p>
+    <p><a href="https://github.com/ayothedoc3/panel-turismo-hotelero-municipal">GitHub</a></p>
+  </div>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>
