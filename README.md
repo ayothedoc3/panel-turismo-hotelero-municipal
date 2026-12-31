@@ -3,7 +3,7 @@
 > **Proyecto demo de Ayokunle Ademola-John – no es un contrato con un cliente**
 > **Demo project by Ayokunle Ademola-John – not a client contract**
 
-**Panel interactivo / Interactive dashboard:** https://ayothedoc3.github.io/panel-turismo-hotelero-municipal/
+**Panel interactivo / Interactive dashboard:** pensado para GitHub Pages (carpeta `docs/`). / designed for GitHub Pages (folder `docs/`).
 
 ## Español
 
